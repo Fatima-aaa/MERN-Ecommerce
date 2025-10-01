@@ -1,0 +1,150 @@
+.confirmationtop {
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: #F5F7F8;
+}
+
+.confirmation-progress3 {
+    padding: 15px;
+    border-bottom: 3px solid #EE9322;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+    width: 358px;
+    }
+    
+    .confirmation-progress1, .confirmation-progress2 {
+    padding: 15px;
+    border-bottom: 1px solid #8E96A4;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+    width: 358px;
+    }
+    
+    .confirmation-sec1 {
+        padding-top: 50px;
+        padding-bottom: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .confirmation-sec11 {
+        background-color: white;
+        width: 650px;
+        height: 225px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 15px;
+        padding: 25px;
+    }
+
+    .confirmation-sec112 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    .confirmation-sec1121 {
+        font-family: "Roboto", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 28.13px;
+        letter-spacing: 0.5px;
+        text-align: left;
+        color: #001C30;
+        margin: 0px;
+    }
+
+    .confirmation-sec1122 {
+        color: #8E96A4;
+        font-family: "Roboto", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 18.75px;
+        text-align: center;
+        margin: 0px;
+    }
+
+    .confirmation-sec12 {
+        background-color: white;
+        width: 650px;
+        border-radius: 15px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .confirmation-sec121 {
+        padding: 10px;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .confirmation-sec121 p {
+        margin: 0px;
+        font-family: "Roboto", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 28.13px;
+        letter-spacing: 0.5px;
+        text-align: left;
+        color: #001C30;
+    }
+
+    .confirmation-sec122, .confirmation-sec123, .confirmation-sec124,
+    .confirmation-sec125, .confirmation-sec126, .confirmation-sec127 {
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .confirmation-sec1221 {
+        margin: 0px;
+        color: #001C30;
+        font-family: "Roboto", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 18.75px;
+        text-align: left;
+    }
+
+    .confirmation-sec1222 {
+        margin: 0px;
+        color: #001C30;
+        font-family: "Roboto", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 18.75px;
+        letter-spacing: 0.5px;
+        text-align: right;
+        width: 40%;
+    }
+
+    .confirmation-sec128 p {
+        margin: 0px;
+        font-family: "Roboto", sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 28.13px;
+        text-align: center;
+        color: #001C30;
+    }
+
+    .confirmation-sec128 {
+        background-color: #F4CE14;
+        padding: 15px;
+        border-radius: 55px;
+        border: none;
+        outline: none;
+        margin-top: 20px;
+    }

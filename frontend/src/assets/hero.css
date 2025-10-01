@@ -1,0 +1,39 @@
+.hero {
+    width: 100%;
+    height: 537px;
+    padding: 50px 20px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F5F7F8;
+    flex-wrap: wrap; 
+}
+
+.chairs2, .chairs3  {
+    border-radius: 15px;
+    height: 208px;
+    max-width: 100%;  
+}
+
+.chairs1 {
+    border-radius: 15px;
+    height: 437px;
+    max-width: 100%;  
+}
+
+.hero-sec1 {
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 440px;
+}
+
+.hero-sec2 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 440px;
+}

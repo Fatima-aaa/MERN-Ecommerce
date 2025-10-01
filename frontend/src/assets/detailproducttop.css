@@ -1,0 +1,440 @@
+.breadscrumb {
+    background-color: #F5F7F8;
+    padding: 15px 100px;
+    display: flex;
+}
+
+.breadscrumb p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28.13px;
+    letter-spacing: 0.5px;
+    margin: 0px;
+    color: #001C30;
+}
+
+.breadscrumb span {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28.13px;
+}
+
+.detailproducttop-sec1 {
+    background-color: #F5F7F8;
+    padding: 50px 100px;
+}
+
+.productimg1 {
+    border-radius: 15px;
+    width: 100%;
+    height: 100%;
+}
+
+.detailproducttop-sec11 {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: flex-start; 
+}
+
+.detailproducttop-imgsec {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.detailproducttop-sec12 {
+    display: flex;
+    gap: 20px;
+}
+
+.productimg2 {
+    border-radius: 15px;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #EE9322;
+}
+
+.productimg3, .productimg4, .productimg5 {
+    border-radius: 15px;
+    width: 108px;
+    height: 108px;
+}
+
+.detailproduct-right1 {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.detailproduct-right11 {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 46.88px;
+    letter-spacing: 0.5px;
+}
+
+.detailproduct-right12 {
+    display: flex;
+    gap: 10px;
+}
+
+.detailproduct-right121 {
+    color: #56AF2C;
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 37.5px;
+    letter-spacing: 0.5px;
+}
+
+.detailproduct-right122 {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 37.5px;
+    letter-spacing: 0.5px;
+    text-decoration-line: line-through;
+}
+
+.detailproduct-right13 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-top: 7px;
+}
+
+.detailproduct-right131 {
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 25px;
+    display: flex;
+    gap: 5px;
+    width: 66px;
+    height: 39px;
+}
+
+.detailproduct-right1311 {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+}
+
+.orngstar {
+    width: 14px;
+    height: 15px;
+    margin-top: 2px;
+}
+
+.detailproduct-right132 {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+    margin: 0px;
+}
+
+.detailproduct-right14 p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 18.75px;
+    color:#8E96A4;
+    margin-top: 5px;
+}
+
+.detailproduct-right14 span {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+}
+
+.btmline {
+    border: 1px solid #8E96A4;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.detailproduct-right2 {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+.detailproduct-right21, .detailproduct-right22, .detailproduct-right23 {
+    display: flex;
+    gap: 15px;
+}
+
+.detailproduct-right21 p, .detailproduct-right22 p, .detailproduct-right23 p {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+    margin: 0px;
+}
+
+.detailproduct-right21 span, .detailproduct-right22 span, .detailproduct-right23 span {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+}
+
+.detailproduct-right3 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+.detailproduct-right31 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detailproduct-right311 {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+    margin: 0px;
+}
+
+.detailproduct-right312 {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.detailproduct-right3121 {
+    display: flex;
+    gap: 10px;
+}
+
+.detailproduct-right3122 {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.negbtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 25px;
+    border: #8E96A4;
+    padding: 10px;
+    background-color: #8E96A4;
+    display: block;
+}
+
+.posbtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 25px;
+    border: #001C30;
+    padding: 10px;
+    background-color: #001C30;
+    position: relative; 
+}
+
+.vectorv {
+    position: absolute;
+    top: 14px;
+    left: 21px;
+}
+
+.inputbtn {
+    border-radius: 25px;
+    border: 1px solid#B6BBC4;
+    padding: 10px;
+    width: 84px;
+    text-align: center;
+}
+
+.inputbtn::placeholder {
+    color: #001C30;
+    text-align: center; 
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 23.44px;
+}
+
+.detailproduct-right3122 span {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28.13px;
+    letter-spacing: 0.5px;
+}
+
+.detailproduct-right3122 p {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+    margin: 0px;
+}
+
+.detailproduct-right32 {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+.detailproduct-right321 {
+    margin: 0px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+    color: #001C30;
+}
+
+.detailproduct-right323 {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+}
+
+.detailproduct-right322 {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+}
+
+.detailproduct-right3221 {
+    border-radius: 55px;
+    border: 1px solid #B6BBC4;
+    padding: 10px 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.arrowdwnn {
+    width: 20px;
+    height: 20px;
+    color: #000000;
+}
+
+.detailproduct-right3221 span {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+}
+
+.detailproduct-right3222 {
+    border-radius: 55px;
+    border: 1px solid #B6BBC4;
+    padding: 10px 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.detailproduct-right32221 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.detailproduct-right32221 span {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+    color: #000000;
+}
+
+.detailproduct-right32221 p {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.75px;
+    margin: 0px;
+}
+
+.detailproduct-right4 {
+    display: flex;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+.detailproduct-right41, .detailproduct-right42 {
+    background-color: white;
+    border-radius: 38px;
+    padding: 15px;
+    width: 58px;
+    height: 58px;
+}
+
+.detailproduct-right43 p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28.13px;
+    color: #001C30;
+    margin: 0px;
+}
+
+.detailproduct-right43 {
+    border-radius: 55px;
+    padding: 15px 25px;
+    border: 1px solid #001C30;
+    width: 220px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.detailproduct-right44 p {
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28.13px;
+    margin: 0px;
+}
+.detailproduct-right44 {
+    background-color: #001C30;
+    border-radius: 55px;
+    padding: 15px 25px;
+    width: 217px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

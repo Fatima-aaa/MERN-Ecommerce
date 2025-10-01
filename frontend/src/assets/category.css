@@ -1,0 +1,48 @@
+.category {
+    width: 100%;
+    padding: 50px 72px;
+    background-color: #F5F7F8;
+    display: flex;
+    gap: 24px;
+    overflow-x: auto; /* enables horizontal scrolling */
+    white-space: nowrap; /* prevents wrapping */
+    box-sizing: border-box;
+
+    /* Optional: hide scrollbar */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.category::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+.category-box {
+    flex: 0 0 auto; /* Prevent shrinking or wrapping */
+    background-color: white;
+    width: 185.83px;
+    height: 169px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.catimg {
+    width: 94px;
+    height: 70px;
+}
+
+.category-box p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 16px; 
+    line-height: 18.75px;
+    letter-spacing: 0.5px;
+    color: #001C30;
+    padding: 0;
+    margin: 0;
+}

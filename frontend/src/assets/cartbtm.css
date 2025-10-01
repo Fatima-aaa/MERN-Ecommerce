@@ -1,0 +1,38 @@
+.cartbtm {
+    background-color: #F5F7F8;
+    padding: 50px 100px;
+}
+
+.cartbtm-sec1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cartbtm-sec12 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.cartbtm-sec11 p {
+    margin: 0px;
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28.13px;
+    letter-spacing: 0.5px;
+    text-align: left;
+}
+
+.cartbtm-sec12 p {
+    margin: 0px;
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28.13px;
+}
+

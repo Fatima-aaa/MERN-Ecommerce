@@ -1,0 +1,236 @@
+.promodeals {
+    width: 100%;
+    padding: 50px;
+    background-color: #F5F7F8;
+    box-sizing: border-box;
+}
+
+.promo-sec1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.promo-sec2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: nowrap;
+    box-sizing: border-box;
+}
+
+/* Header titles & badges */
+.promo-span1 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.promo-span1 p {
+    margin: 0;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 0.5px;
+    color: #001C30;
+}
+
+.promo-span1 span {
+    background-color: #F4CE14;
+    border-radius: 25px;
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1; /* prevents extra height from line-height */
+    height: 26px; /* fixed height to prevent increase */
+    padding: 0 12px; /* vertical padding removed, horizontal increased */
+    display: inline-flex;
+    align-items: center; /* vertically center text */
+    white-space: nowrap; /* prevent wrapping */
+}
+
+.promo-span2 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.promo-span2 span {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.arrowrgt {
+    width: 14px;
+    height: 14px;
+}
+
+/* Promo Cards */
+.promo-card1,
+.promo-card2,
+.promo-card3 {
+    width: 320px;
+    height: 210px;
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.promo-card1 {
+    background-color: #FAF5EF;
+}
+
+.promo-card2 {
+    background-color: #EEEDF1;
+}
+
+.promo-card3 {
+    background-color: #D2F1CA;
+}
+
+.promoimg3 {
+    width: 90px;
+    height: 120px;
+    border-radius: 8px;
+}
+
+/* Promo Content */
+.promo-content {
+    width: 170px;
+    height: auto;
+}
+
+.promocontent1 p {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.promo-cost {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 4px;
+}
+
+.cutoffprice {
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8E96A4;
+    position: relative;
+}
+
+.cutoffprice::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 1px;
+    background-color: #D83F31;
+    transform: rotate(-10deg);
+}
+
+.newprice {
+    color: #001C30;
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.promo-available {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 4px;
+}
+
+.promoavailable1 {
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    color: #8E96A4;
+}
+
+.promoavailable2 {
+    color: #56AF2C;
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.promo-sold {
+    color: white;
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 700;
+    height: 20px;
+    background: linear-gradient(90deg, #FF7C02 0%, #F4CE14 100%);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4px;
+    width: 100%;
+}
+
+/* Bottom Row - Button + Heart */
+.promocontent2 {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.promo-btn {
+    height: 30px;
+    padding: 6px 10px;
+    border-radius: 18px;
+    background-color: #001C30;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-sizing: border-box;
+}
+
+.promo-btn p {
+    color: white;
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 0;
+    line-height: 16px;
+}
+
+.promo-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: white;
+    padding: 5px;
+}
+
+.promobag {
+    width: 12px;
+    height: 12px;
+}
+
+.promo-heart {
+    width: 14px;
+    height: 14px;
+    margin-left: 2px;
+}

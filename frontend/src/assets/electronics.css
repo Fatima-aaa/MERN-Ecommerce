@@ -1,0 +1,162 @@
+.electronics {
+    width: 100%;
+    padding: 50px 50px 50px 50px; /* equal padding all around */
+    background-color: #F5F7F8;
+    box-sizing: border-box;
+}
+
+.electronics-sec1 {
+    width: 100%;
+    height: 29px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+.electronics-sec11 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.electronics-sec11 p {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-size: 20px; /* smaller */
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    color: #001C30;
+}
+
+.electronics-sec12 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.electronics-sec12 span {
+    font-family: Roboto, sans-serif;
+    font-size: 20px; /* smaller */
+    font-weight: 500;
+    line-height: 24px;
+    padding-top: 10px;
+}
+
+.arrowrgt {
+    width: 14px; /* smaller */
+    height: 14px;
+}
+
+.electronics-sec21 {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px; /* space between cards */
+    height: auto;
+    box-sizing: border-box;
+}
+
+/* Reduced card size */
+.electronics-card {
+    width: 250px; /* smaller width */
+    height: auto;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: white;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.electronicsimg {
+    width: 220px; /* smaller */
+    height: 220px; /* smaller */
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.electronics-card21 {
+    width: 220px; /* adjusted to image width */
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.electronics-card21 p {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px; /* smaller */
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.electronics-card21 span {
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px; /* smaller */
+    font-weight: 500;
+    line-height: 14px;
+    margin-top: -5px;
+}
+
+.electronics-card22 {
+    width: 220px;
+    height: 39px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    box-sizing: border-box;
+}
+
+.electronics-card221 p {
+    color: #EE9322;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px; /* smaller */
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.electronics-card222 {
+    background-color: #001C30;
+    width: 70px; /* smaller */
+    height: 35px; /* smaller */
+    padding: 8px 12px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.electronics-card222 p {
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px; /* smaller */
+    font-weight: 500;
+    line-height: 18px;
+    margin: 0;
+}
+
+.electronics-card1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.electronics-sec2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,133 @@
+.productspecs {
+    background-color: #F5F7F8;
+}
+
+.productspecs-sec2 {
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #8E96A4;
+}
+
+.productspecs-sec2div {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.productspecs-sec2div p {
+    margin: 0px;
+    color: #8E96A4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 35px;
+    text-align: left;
+}
+
+.productspecs-sec2div span {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28.13px;
+    text-align: left;
+}
+.detailproductspecs-sec21 p, .detailproductspecs-sec22 p, .detailproductspecs-sec23 p {
+    color: #001C30;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28.13px;
+    letter-spacing: 0.5px;
+    margin: 0px;
+}
+
+.detailproductspecs-sec21, .detailproductspecs-sec22, .detailproductspecs-sec23 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #8E96A4;
+}
+
+.detailproductspecs-sec22 {
+    background-color: #F4CE14;
+    border-bottom: 1px solid #F4CE14;
+}
+
+.detailproductspecs-sec2 {
+    background-color: #F5F7F8;
+    padding: 50px 100px 20px 100px;
+}
+.p1 {
+    margin-right: 280px !important;
+}
+.p2 {
+    margin-right: 218px !important;
+}
+.p3 {
+    margin-right: 166px !important;
+}
+.p4 {
+    margin-right: 192px !important;
+}
+.p5 {
+    margin-right: 184px !important;
+}
+.p6 {
+    margin-right: 222px !important;
+}
+.p7 {
+    margin-right: 250px !important;
+}
+.p8 {
+    margin-right: 182px !important;
+}
+.p9 {
+    margin-right: 246px !important;
+}
+.p10 {
+    margin-right: 240px !important;
+}
+.p11 {
+    margin-right: 132px !important;
+}
+.p12 {
+    margin-right: 175px !important;
+}
+.p13 {
+    margin-right: 276px !important;
+}
+.p14 {
+    margin-right: 316px !important;
+}
+.p15 {
+    margin-right: 292px !important;
+}
+.p16 {
+    margin-right: 296px !important;
+}
+.p17 {
+    margin-right: 302px !important;
+}
+.p18 {
+    margin-right: 256px !important;
+}
+.p19 {
+    margin-right: 130px !important;
+}
+.p20 {
+    margin-right: 312px !important;
+}
+.p21 {
+    margin-right: 215px !important;
+}
+
+.productspecsline2 {
+    height: 50px;
+    background-color: #F5F7F8;
+    padding-left: 100px;
+    padding-right: 100px;
+}
